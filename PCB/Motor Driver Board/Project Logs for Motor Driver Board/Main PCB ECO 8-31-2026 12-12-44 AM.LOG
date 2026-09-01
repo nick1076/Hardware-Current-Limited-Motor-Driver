@@ -1,0 +1,73 @@
+Change Component Designator: OldDesignator=C8 NewDesignator=C10
+Change Component Designator: OldDesignator=C9 NewDesignator=C14
+Change Component Designator: OldDesignator=C10 NewDesignator=C8
+Change Component Designator: OldDesignator=C11 NewDesignator=C9
+Change Component Designator: OldDesignator=C12 NewDesignator=C11
+Change Component Designator: OldDesignator=C13 NewDesignator=C12
+Change Component Designator: OldDesignator=C14 NewDesignator=C15
+Change Component Designator: OldDesignator=C15 NewDesignator=C13
+Change Component Designator: OldDesignator=U6 NewDesignator=U8
+Change Component Designator: OldDesignator=U7 NewDesignator=U6
+Change Component Designator: OldDesignator=U8 NewDesignator=U7
+Added Component: Designator=R6(RESC1608X55X25NL10T15)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "RT0603BRE071KL"; VariantName = "[No Variations]"
+Added Component: Designator=R7(RESC1608X55X25NL10T15)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "RT0603BRE071KL"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=5V0 Pin=R6-2
+Added Pin To Net: NetName=5V0 Pin=R7-2
+Added Pin To Net: NetName=5V0 Pin=U6-10
+Added Pin To Net: NetName=GND Pin=U6-11
+Added Pin To Net: NetName=GND Pin=U6-12
+Added Pin To Net: NetName=5V0 Pin=U6-13
+Added Pin To Net: NetName=NetR6_1 Pin=R6-1
+Added Pin To Net: NetName=NetR6_1 Pin=U3-3
+Added Pin To Net: NetName=NetR6_1 Pin=U8-10
+Added Net: Name=NetR6_1
+Added Pin To Net: NetName=NetR7_1 Pin=R7-1
+Added Pin To Net: NetName=NetR7_1 Pin=U3-2
+Added Pin To Net: NetName=NetR7_1 Pin=U8-11
+Added Net: Name=NetR7_1
+Added Pin To Net: NetName=NetU1_1 Pin=U1-1
+Added Net: Name=NetU1_1
+Added Pin To Net: NetName=NetU1_5 Pin=U1-5
+Added Net: Name=NetU1_5
+Added Pin To Net: NetName=NetU3_4 Pin=U3-4
+Added Pin To Net: NetName=NetU3_4 Pin=U8-4
+Added Net: Name=NetU3_4
+Added Pin To Net: NetName=NetU7_1 Pin=U7-1
+Added Pin To Net: NetName=NetU7_1 Pin=U7-2
+Added Pin To Net: NetName=NetU7_1 Pin=U8-2
+Added Net: Name=NetU7_1
+Added Pin To Net: NetName=NetU7_5 Pin=U7-5
+Added Pin To Net: NetName=NetU7_5 Pin=U7-6
+Added Pin To Net: NetName=NetU7_5 Pin=U8-3
+Added Net: Name=NetU7_5
+Added Pin To Net: NetName=NetU7_23 Pin=U7-23
+Added Pin To Net: NetName=NetU7_23 Pin=U8-19
+Added Net: Name=NetU7_23
+Added Pin To Net: NetName=NetU8_5 Pin=U8-5
+Added Net: Name=NetU8_5
+Added Pin To Net: NetName=NetU8_6 Pin=U8-6
+Added Net: Name=NetU8_6
+Added Pin To Net: NetName=NetU8_7 Pin=U8-7
+Added Net: Name=NetU8_7
+Added Pin To Net: NetName=NetU8_8 Pin=U8-8
+Added Net: Name=NetU8_8
+Added Pin To Net: NetName=NetU8_9 Pin=U8-9
+Added Net: Name=NetU8_9
+Added Pin To Net: NetName=NetU8_14 Pin=U8-14
+Added Net: Name=NetU8_14
+Added Pin To Net: NetName=NetU8_16 Pin=U8-16
+Added Net: Name=NetU8_16
+Added Pin To Net: NetName=NetU8_17 Pin=U8-17
+Added Net: Name=NetU8_17
+Added Pin To Net: NetName=NetU8_18 Pin=U8-18
+Added Net: Name=NetU8_18
+Added Member To Class: ClassName=Main Member=Component R3 10k
+Added Member To Class: ClassName=Main Member=Component R6 10k
+Added Member To Class: ClassName=Main Member=Component R7 10k
+Added Member To Class: ClassName=Main Member=Component U1 FT232RNL-REEL
+Added Member To Class: ClassName=Main Member=Component U5 NC7SZ04P5X
+Added Member To Class: ClassName=Main Member=Component U8 ATTINY3226-SFR

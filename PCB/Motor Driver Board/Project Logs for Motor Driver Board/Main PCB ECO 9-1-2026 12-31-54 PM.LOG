@@ -1,0 +1,18 @@
+Added Pin To Net: NetName=GND Pin=U5-4
+Added Member To Class: ClassName=Main Member=Component C5 0.1uF
+Added Member To Class: ClassName=Main Member=Component C7 0.1uF
+Added Member To Class: ClassName=Main Member=Component C8 0.1uF
+Added Member To Class: ClassName=Main Member=Component C9 0.1uF
+Added Member To Class: ClassName=Main Member=Component C13 0.1uF
+Added Member To Class: ClassName=Main Member=Component C15 0.1uF
+Added Member To Class: ClassName=Main Member=Component C16 0.1uF
+Added Member To Class: ClassName=Main Member=Component R3 5.1kO
+Added Member To Class: ClassName=Main Member=Component R6 100k
+Added Member To Class: ClassName=Main Member=Component R7 10K
+Added Member To Class: ClassName=Main Member=Component R8 1k
+Added Member To Class: ClassName=Main Member=Component R9 10m
+Added Member To Class: ClassName=Main Member=Component R10 10k
+Added Member To Class: ClassName=Main Member=Component U3 MCP4728T-E/UN
+Added Member To Class: ClassName=Main Member=Component U5 LM393LVPWR
+Added Member To Class: ClassName=Main Member=Component U6 TB6612FNG,C,8,EL
+Added Member To Class: ClassName=Main Member=Component U7 SN74LVC1G08DCKR

@@ -1,0 +1,119 @@
+Remove Pin from Net: Failed to remove Pin
+Remove Pin from Net: Failed to remove Pin
+Remove Pin from Net: Failed to remove Pin
+Remove Pin from Net: Failed to remove Pin
+Remove Pin from Net: Failed to remove Pin
+Remove Pin from Net: Failed to remove Pin
+Remove Pin from Net: Failed to remove Pin
+Removed Pin From Net: NetName=GND Pin=C?-1
+Remove Pin from Net: Failed to remove Pin
+Remove Pin from Net: Failed to remove Pin
+Remove Pin from Net: Failed to remove Pin
+Remove Pin from Net: Failed to remove Pin
+Remove Pin from Net: Failed to remove Pin
+Remove Pin from Net: Failed to remove Pin
+Remove Pin from Net: Failed to remove Pin
+Removed Pin From Net: NetName=3V3FTDI Pin=C?-2
+Remove Pin from Net: Failed to remove Pin
+Remove Pin from Net: Failed to remove Pin
+Remove Pin from Net: Failed to remove Pin
+Remove Pin from Net: Failed to remove Pin
+Remove Pin from Net: Failed to remove Pin
+Remove Pin from Net: Failed to remove Pin
+Remove Pin from Net: Failed to remove Pin
+Remove Pin from Net: Failed to remove Pin
+Remove Pin from Net: Failed to remove Pin
+Remove Pin from Net: Failed to remove Pin
+Remove Pin from Net: Failed to remove Pin
+Remove Pin from Net: Failed to remove Pin
+Remove Pin from Net: Failed to remove Pin
+Remove Pin from Net: Failed to remove Pin
+Removed Member From Class: ClassName=Main Member=C?
+Change Component Designator: OldDesignator=J? NewDesignator=J1
+Change Component Designator: OldDesignator=R? NewDesignator=R1
+Change Component Designator: OldDesignator=R? NewDesignator=R2
+Change Component Designator: OldDesignator=R? NewDesignator=R3
+Change Component Designator: OldDesignator=R? NewDesignator=R4
+Change Component Designator: OldDesignator=R? NewDesignator=R5
+Change Component Designator: OldDesignator=S? NewDesignator=S1
+Change Component Designator: OldDesignator=U1 NewDesignator=U3
+Change Component Designator: OldDesignator=U2 NewDesignator=U4
+Change Component Designator: OldDesignator=U3 NewDesignator=U1
+Change Component Designator: OldDesignator=U4 NewDesignator=U5
+Change Component Designator: OldDesignator=U5 NewDesignator=U2
+Change Component Designator: OldDesignator=U7 NewDesignator=U8
+Change Component Designator: OldDesignator=U8 NewDesignator=U7
+Added Component: Designator=C1(WCAP-CSGP_0603_L1.6W0.8H0.8_Reflow)
+Added Component: Designator=C2(WCAP-CSGP_0603_L1.6W0.8H0.8_Reflow)
+Added Component: Designator=C3(WCAP-CSGP_0603_L1.6W0.8H0.8_Reflow)
+Added Component: Designator=C4(WCAP-CSGP_0603_L1.6W0.8H0.8_Reflow)
+Added Component: Designator=C5(WCAP-CSGP_0603_L1.6W0.8H0.8_Reflow)
+Added Component: Designator=C6(WCAP-CSGP_0603_L1.6W0.8H0.8_Reflow)
+Added Component: Designator=C7(WCAP-CSGP_0603_L1.6W0.8H0.8_Reflow)
+Added Component: Designator=C8(WCAP-CSGP_0603_L1.6W0.8H0.8_Reflow)
+Added Component: Designator=C9(WCAP-CSGP_0603_L1.6W0.8H0.8_Reflow)
+Added Component: Designator=C10(WCAP-CSGP_0603_L1.6W0.8H0.8_Reflow)
+Added Component: Designator=C11(WCAP-CSGP_0603_L1.6W0.8H0.8_Reflow)
+Added Component: Designator=C12(WCAP-CSGP_0603_L1.6W0.8H0.8_Reflow)
+Added Component: Designator=C13(WCAP-CSGP_0603_L1.6W0.8H0.8_Reflow)
+Added Component: Designator=C14(WCAP-CSGP_0603_L1.6W0.8H0.8_Reflow)
+Added Component: Designator=C15(WCAP-CSGP_0603_L1.6W0.8H0.8_Reflow)
+Added Pin To Net: NetName=5V0USB Pin=C1-1
+Added Pin To Net: NetName=GND Pin=C1-2
+Added Pin To Net: NetName=5V0USB Pin=C2-1
+Added Pin To Net: NetName=GND Pin=C2-2
+Added Pin To Net: NetName=GND Pin=C3-1
+Added Pin To Net: NetName=3V3FTDI Pin=C3-2
+Added Pin To Net: NetName=5V0 Pin=C4-1
+Added Pin To Net: NetName=GND Pin=C4-2
+Added Pin To Net: NetName=5V0 Pin=C5-1
+Added Pin To Net: NetName=GND Pin=C5-2
+Added Pin To Net: NetName=GND Pin=C6-1
+Added Pin To Net: NetName=5V0 Pin=C6-2
+Added Pin To Net: NetName=GND Pin=C7-1
+Added Pin To Net: NetName=5V0 Pin=C7-2
+Added Pin To Net: NetName=5V0 Pin=C8-1
+Added Pin To Net: NetName=GND Pin=C8-2
+Added Pin To Net: NetName=5V0 Pin=C9-1
+Added Pin To Net: NetName=GND Pin=C9-2
+Added Pin To Net: NetName=GND Pin=C10-1
+Added Pin To Net: NetName=5V0 Pin=C10-2
+Added Pin To Net: NetName=GND Pin=C11-1
+Added Pin To Net: NetName=VMOTOR Pin=C11-2
+Added Pin To Net: NetName=GND Pin=C12-1
+Added Pin To Net: NetName=5V0 Pin=C12-2
+Added Pin To Net: NetName=GND Pin=C13-1
+Added Pin To Net: NetName=VMOTOR Pin=C13-2
+Added Pin To Net: NetName=5V0 Pin=C14-1
+Added Pin To Net: NetName=GND Pin=C14-2
+Added Pin To Net: NetName=GND Pin=C15-1
+Added Pin To Net: NetName=5V0 Pin=C15-2
+Change Net Name : Old Net Name=NetJ?_A5 New Net Name=NetJ1_A5
+Change Net Name : Old Net Name=NetJ?_A6 New Net Name=NetJ1_A6
+Change Net Name : Old Net Name=NetJ?_A7 New Net Name=NetJ1_A7
+Change Net Name : Old Net Name=NetJ?_B5 New Net Name=NetJ1_B5
+Change Net Name : Old Net Name=NetR?_1 New Net Name=NetR1_1
+Change Net Name : Old Net Name=NetR?_2 New Net Name=NetR3_2
+Change Net Name : Old Net Name=NetS?_2 New Net Name=NetS1_2
+Added Pin To Net: NetName=NetR5_2 Pin=R5-2
+Added Pin To Net: NetName=NetR5_2 Pin=U8-19
+Added Net: Name=NetR5_2
+Added Member To Class: ClassName=Main Member=Component C1 4.7uF
+Added Member To Class: ClassName=Main Member=Component C2 0.1uF
+Added Member To Class: ClassName=Main Member=Component C3 0.1uF
+Added Member To Class: ClassName=Main Member=Component C4 0.1uF
+Added Member To Class: ClassName=Main Member=Component C5 0.1uF
+Added Member To Class: ClassName=Main Member=Component C6 10uF
+Added Member To Class: ClassName=Main Member=Component C7 0.1uF
+Added Member To Class: ClassName=Main Member=Component C8 0.1uF
+Added Member To Class: ClassName=Main Member=Component C9 10nF
+Added Member To Class: ClassName=Main Member=Component C10 0.1uF
+Added Member To Class: ClassName=Main Member=Component C11 0.1uF
+Added Member To Class: ClassName=Main Member=Component C12 10uF
+Added Member To Class: ClassName=Main Member=Component C13 10uF
+Added Member To Class: ClassName=Main Member=Component C14 0.1uF
+Added Member To Class: ClassName=Main Member=Component C15 0.1uF
+Added Member To Class: ClassName=Main Member=Component R1 100k
+Added Member To Class: ClassName=Main Member=Component R2 5.1kO
+Added Member To Class: ClassName=Main Member=Component R4 5.1kO
+Added Member To Class: ClassName=Main Member=Component R5 10k

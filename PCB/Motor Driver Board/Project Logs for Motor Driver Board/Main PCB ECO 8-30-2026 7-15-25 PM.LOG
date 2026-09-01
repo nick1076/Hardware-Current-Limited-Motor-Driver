@@ -1,0 +1,18 @@
+Change Component Footprint: Designator=U? Old Footprint=FP-C04-094-MFG New Footprint=SOIC20_SO_MCH
+Change Component Comment : Designator=U? Old Comment=ATTINY3226-SF New Comment=ATTINY3226-SU
+Change Managed Component Library Link : Designator=U? Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID= Old ItemGUID=7D5A6DBE-74C5-48DC-829D-C7C9B27BEC58 New ItemGUID= Old RevisionGUID=A509558F-4479-4811-8FE1-164232424A89 New RevisionGUID=
+Change component parameters: Designator = "U?" ("U?"); Footprint = "FP-C04-094-MFG"; UniqueID = "\NYTHZFCP" ("\NYTHZFCP")
+Change component parameters (AddParameter): Name = "Copyright"; Value = "Copyright (C) 2025 Ultra Librarian. All rights reserved."; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Name"; Value = "Microchip"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "ATTINY3226-SU"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RefDes"; Value = "RefDes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "Type"; VariantName = "[No Variations]"
+Added Member To Class: ClassName=Main Member=Component U? INA240A2DR
+Added Member To Class: ClassName=Main Member=Component U? MCP4728T-E/UN
+Added Member To Class: ClassName=Main Member=Component U? NC7SZ04P5X
+Added Member To Class: ClassName=Main Member=Component U? SN74LVC1G08DCKR
+Added Member To Class: ClassName=Main Member=Component U? NC7SZ04P5X
+Added Member To Class: ClassName=Main Member=Component U? ATTINY3226-SU
+Added Member To Class: ClassName=Main Member=Component U? SN74LVC1G08DCKR
+Added Member To Class: ClassName=Main Member=Component U? TB6612FNG,C,8,EL
+Added Member To Class: ClassName=Main Member=Component U? FT232RNL-REEL
