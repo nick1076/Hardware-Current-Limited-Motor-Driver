@@ -1,0 +1,29 @@
+Change Net Name : Old Net Name=NetC6_1 New Net Name=BUCK_PH
+Change Net Name : Old Net Name=NetC6_2 New Net Name=BUCK_BOOT
+Change Net Name : Old Net Name=NetC11_2 New Net Name=BUCK_OUT_6V0
+Change Net Name : Old Net Name=NetC14_2 New Net Name=BUCK_COMP
+Change Net Name : Old Net Name=NetC25_1 New Net Name=COMPARATOR_IN
+Change Net Name : Old Net Name=NetD1_1 New Net Name=PREUPDI_TX
+Change Net Name : Old Net Name=NetD1_2 New Net Name=PREUPDI
+Change Net Name : Old Net Name=NetJ3_1 New Net Name=SENSE-
+Change Net Name : Old Net Name=NetR7_1 New Net Name=BUCK_VSENSE
+Change Net Name : Old Net Name=NetR13_2 New Net Name=COMPARATOR_OUT
+Change Net Name : Old Net Name=NetR15_2 New Net Name=SENSE+
+Change Net Name : Old Net Name=NetU3_1 New Net Name=DFF_QBAR_AND_IN
+Change Net Name : Old Net Name=NetU7_4 New Net Name=DFF_SET
+Change Net Color : Old Net Color=RGB(79, 221, 35) New Net Color=RGB(110, 255, 110)
+Change Net Color : Old Net Color=RGB(79, 221, 35) New Net Color=RGB(110, 255, 110)
+Change Net Color : Old Net Color=RGB(79, 221, 35) New Net Color=RGB(110, 255, 110)
+Change Net Color : Old Net Color=RGB(158, 161, 117) New Net Color=RGB(110, 255, 255)
+Change Net Color : Old Net Color=RGB(79, 221, 35) New Net Color=RGB(110, 255, 110)
+Added Member To Class: ClassName=Main Member=Component C8 0.1uF
+Added Member To Class: ClassName=Main Member=Component C9 1uF
+Added Member To Class: ClassName=Main Member=Component C14 10pF
+Added Member To Class: ClassName=Main Member=Component C15 8.2nF
+Added Member To Class: ClassName=Main Member=Component C18 1uF
+Added Member To Class: ClassName=Main Member=Component J2 PJ-002A
+Added Member To Class: ClassName=Main Member=Component R8 10k
+Added Member To Class: ClassName=Main Member=Component R11 1.58k
+Added Member To Class: ClassName=Main Member=Component U3 SN74LVC1G08DCKR
+Added Member To Class: ClassName=Main Member=Component U5 MCP1755T-5002E/OT
+Added Member To Class: ClassName=Main Member=Component U8 MCP1755T-5002E/OT

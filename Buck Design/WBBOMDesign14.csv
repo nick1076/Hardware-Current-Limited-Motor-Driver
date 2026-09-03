@@ -1,0 +1,13 @@
+﻿Part,Manufacturer,Part Number,Quantity,Price ($),Footprint (mm²),Description
+Css,KEMET,CC0805C822J4HACTU,1,0.1,11,Cap: 8.2 nF  Total Derated Cap: 8.2 nF  VDC: 10 V  ESR: 1 mΩ  Package: 0201  
+Ccomp2,Kemet,C1206C109C5GACTU,1,0.13,10.92,Cap: 1 pF  Total Derated Cap: 1 pF  VDC: 50 V  ESR: 821 mΩ  Package: 1206  
+U1,Texas Instruments,TPS54331DDAR,1,0.713,55.2,
+Rfbb,Vishay-Dale,CRCW12061K58FKEA,1,0.01,10.92,Resistance: 1.58 kΩ  Tolerance: 1.0%  Power: 250 mW  
+Cboot,Cal-Chip Electronics  Inc.,GMC31X7R104K10NT,1,0.14,10.92,Cap: 100 nF  Total Derated Cap: 100 nF  VDC: 25 V  ESR: 280 mΩ  Package: 0805  
+Cin,MuRata,GRM31CR71C106KAC7L,2,0.08,10.92,Cap: 10 µF  Total Derated Cap: 12 µF  VDC: 16 V  ESR: 4.16 mΩ  Package: 1206  
+L1,Bourns,SDR0805-180ML,1,0.34,96.04,L: 18 µH  DCR: 100 mΩ  IDC: 1.6 A  
+Rfbt,Vishay-Dale,CRCW120610K2FKEA,1,0.01,10.92,Resistance: 10.2 kΩ  Tolerance: 1.0%  Power: 250 mW  
+Cout,MuRata,GRM31CR61A476KE15L,1,0.21,10.92,Cap: 47 µF  Total Derated Cap: 17 µF  VDC: 10 V  ESR: 3.71 mΩ  Package: 1206  
+D1,Toshiba,CMS06,1,0.2,19.38,Type: Schottky  VRRM: 30 V  Io: 2 A  
+Ccomp,TDK,C3216C0G2A472J085AA,1,0.07675,10.92,Cap: 4.7 nF  Total Derated Cap: 4.7 nF  VDC: 100 V  ESR: 8.3 mΩ  Package: 1206  
+Rcomp,Vishay-Dale,CRCW120610K5FKEA,1,0.01,10.92,Resistance: 10.5 kΩ  Tolerance: 1.0%  Power: 250 mW  

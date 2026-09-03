@@ -1,0 +1,9 @@
+Removed Pin From Net: NetName=12V0 Pin=U4-3
+Removed Pin From Net: NetName=NetU2_6 Pin=U10-5
+Removed Pin From Net: NetName=COMPARATOR_OUT Pin=U12-1
+Removed Pin From Net: NetName=DFF_SET Pin=U12-4
+Added Pin To Net: NetName=DFF_SET Pin=U12-1
+Added Pin To Net: NetName=COMPARATOR_OUT Pin=U12-4
+Added Pin To Net: NetName=NetU2_7 Pin=U2-7
+Added Pin To Net: NetName=NetU2_7 Pin=U10-5
+Added Net: Name=NetU2_7

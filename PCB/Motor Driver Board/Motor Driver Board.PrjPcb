@@ -50,6 +50,40 @@ PrefsVaultGUID=
 PrefsRevisionGUID=
 
 [Document1]
+DocumentPath=SDR0805-180ML.SchLib
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=LLOJBPQI
+
+[Document2]
+DocumentPath=SDR0805-180ML.PcbLib
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=RFOOPFUO
+
+[Document3]
 DocumentPath=ATTINY3226-SU.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -66,7 +100,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=MYERUIUQ
 
-[Document2]
+[Document4]
 DocumentPath=ATTINY3226-SU.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -83,7 +117,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=QGREIDRU
 
-[Document3]
+[Document5]
 DocumentPath=MCP4728T-EUN.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -100,7 +134,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=AKNBEPDB
 
-[Document4]
+[Document6]
 DocumentPath=MCP4728T-EUN.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -117,7 +151,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=FAMFXBIP
 
-[Document5]
+[Document7]
 DocumentPath=74HC74D.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -134,7 +168,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=JPUAQLPE
 
-[Document6]
+[Document8]
 DocumentPath=74HC74D.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -151,7 +185,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=HCFRCPJH
 
-[Document7]
+[Document9]
 DocumentPath=..\Libraries\TB6612FNG,C,8,EL.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -168,7 +202,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=GYRQSXOJ
 
-[Document8]
+[Document10]
 DocumentPath=..\Libraries\TB6612FNG,C,8,EL.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -185,7 +219,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=DNTBPAKT
 
-[Document9]
+[Document11]
 DocumentPath=Main.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -202,7 +236,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=ZVPPXMXN
 
-[Document10]
+[Document12]
 DocumentPath=Main.PcbDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -219,7 +253,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=HGFOWPKJ
 
-[Document11]
+[Document13]
 DocumentPath=LM393LVPWR.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -236,7 +270,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=NDTKSHDB
 
-[Document12]
+[Document14]
 DocumentPath=LM393LVPWR.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -1202,9 +1236,9 @@ UpdateVariants=1
 UpdateToLatestRevision=1
 PartTypes=0
 ComponentLibIdentifierKind0=Library Name And Type
-ComponentLibraryIdentifier0=LM393LVPWR.SchLib
-ComponentDesignItemID0=LM393LVPWR
-ComponentSymbolReference0=LM393LVPWR
+ComponentLibraryIdentifier0=SDR0805-180ML.SchLib
+ComponentDesignItemID0=SDR0805-180ML
+ComponentSymbolReference0=SDR0805-180ML
 ComponentUpdate0=1
 ComponentIsDeviceSheet0=0
 FullReplace=1
@@ -1224,15 +1258,20 @@ ParameterName0=Comment
 ParameterUpdate0=1
 ParameterName1=Component Kind
 ParameterUpdate1=1
-ParameterName2=Description
+ParameterName2=Copyright
 ParameterUpdate2=1
-ParameterName3=Library Reference
+ParameterName3=Description
 ParameterUpdate3=1
-ModelTypeGroup0=PCBLIB
-ModelTypeUpdate0=1
-ModelType0=PCBLIB
-ModelName0=LM393LVPWR
-ModelUpdate0=1
+ParameterName4=Library Reference
+ParameterUpdate4=1
+ParameterName5=Manufacturer_Name
+ParameterUpdate5=1
+ParameterName6=Manufacturer_Part_Number
+ParameterUpdate6=1
+ParameterName7=RefDes
+ParameterUpdate7=1
+ParameterName8=Type
+ParameterUpdate8=1
 
 [DatabaseUpdateOptions]
 SelectedOnly=0
@@ -1241,13 +1280,46 @@ UpdateToLatestRevision=1
 PartTypes=0
 
 [NetInfos]
-Net1=NetName=3V3FTDI|NetColor=$0001C0FF
-Net2=NetName=5V0|NetColor=$000101FF
-Net3=NetName=5V0USB|NetColor=$00014FFF
-Net4=NetName=GND|NetColor=$00010101
-Net5=NetName=NetR?_1|NetColor=$00FF01AE
-Net6=NetName=NetR6_1|NetColor=$00FF01D2
-Net7=NetName=NetR7_1|NetColor=$00FF0701
+Net1=NetName=12V0|NetColor=$00FF01F0
+Net2=NetName=AVDD|NetColor=$0001F0FF
+Net3=NetName=BUCK_BOOT|NetColor=$006EFF6E
+Net4=NetName=BUCK_COMP|NetColor=$006EFF6E
+Net5=NetName=BUCK_PH|NetColor=$006EFF6E
+Net6=NetName=BUCK_VSENSE|NetColor=$006EFF6E
+Net7=NetName=COMPARATOR_IN|NetColor=$00FFFF6E
+Net8=NetName=COMPARATOR_OUT|NetColor=$00FFFF6E
+Net9=NetName=DVDD|NetColor=$00017FFF
+Net10=NetName=NetC13_2|NetColor=$0023DD4F
+Net11=NetName=NetC14_2|NetColor=$0023DD4F
+Net12=NetName=NetC25_1|NetColor=$00FFFF6E
+Net13=NetName=NetC6_1|NetColor=$0023DD4F
+Net14=NetName=NetC6_2|NetColor=$0023DD4F
+Net15=NetName=NetC8_2|NetColor=$0023DD4F
+Net16=NetName=NetD1_1|NetColor=$00FFFF6E
+Net17=NetName=NetD1_2|NetColor=$00FFFF6E
+Net18=NetName=NetJ1_A6|NetColor=$00FFFF6E
+Net19=NetName=NetJ1_A7|NetColor=$00FFFF6E
+Net20=NetName=NetJ2_1|NetColor=$00FFFF6E
+Net21=NetName=NetR10_1|NetColor=$00FFFF6E
+Net22=NetName=NetR11_1|NetColor=$00FFFF6E
+Net23=NetName=NetR13_2|NetColor=$00FFFF6E
+Net24=NetName=NetR14_2|NetColor=$00FFFF6E
+Net25=NetName=NetR15_2|NetColor=$00FFFF6E
+Net26=NetName=NetR2_1|NetColor=$00FFFF6E
+Net27=NetName=NetR7_1|NetColor=$0023DD4F
+Net28=NetName=NetR8_1|NetColor=$00FFFF6E
+Net29=NetName=NetR9_1|NetColor=$00FFFF6E
+Net30=NetName=NetS1_1|NetColor=$00FFFF6E
+Net31=NetName=NetS1_2|NetColor=$00FFFF6E
+Net32=NetName=NetS1_4|NetColor=$00FFFF6E
+Net33=NetName=NetS1_5|NetColor=$00FFFF6E
+Net34=NetName=NetU2_6|NetColor=$00FFFF6E
+Net35=NetName=PREUPDI|NetColor=$00FFFF6E
+Net36=NetName=PREUPDI_TX|NetColor=$00FFFF6E
+Net37=NetName=SCL|NetColor=$00FFFF6E
+Net38=NetName=SDA|NetColor=$00FFFF6E
+Net39=NetName=SENSE-|NetColor=$00FFFF6E
+Net40=NetName=SENSE+|NetColor=$00FFFF6E
 
 [Comparison Options]
 ComparisonOptions0=Kind=Net|MinPercent=75|MinMatch=3|ShowMatch=0|UseName=-1|InclAllRules=0

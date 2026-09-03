@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=DVDD Pin=U11-13
+Removed Pin From Net: NetName=DVDD Pin=U11-14
+Added Pin To Net: NetName=12V0 Pin=U11-13
+Added Pin To Net: NetName=12V0 Pin=U11-14

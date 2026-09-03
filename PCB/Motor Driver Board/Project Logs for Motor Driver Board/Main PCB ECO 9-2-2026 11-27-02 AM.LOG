@@ -1,0 +1,15 @@
+Added Component: Designator=L1(IND_BOURNS_SDR0805)
+Add component (AddParameter): Name = "Copyright"; Value = "Copyright (C) 2026 Ultra Librarian. All rights reserved."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Bourns Electronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "SDR0805-180ML"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetC10_2 Pin=L1-1
+Added Pin To Net: NetName=NetC6_1 Pin=L1-2
+Added Member To Class: ClassName=Main Member=Component C8 0.1uF
+Added Member To Class: ClassName=Main Member=Component C12 10pF
+Added Member To Class: ClassName=Main Member=Component C13 8.2nF
+Added Member To Class: ClassName=Main Member=Component L1 SDR0805-180ML
+Added Member To Class: ClassName=Main Member=Component R7 10k
+Added Member To Class: ClassName=Main Member=Component R10 1.58k
+Added Member To Class: ClassName=Main Member=Component U3 SN74LVC1G08DCKR

@@ -1,0 +1,29 @@
+Removed Pin From Net: NetName=GND Pin=C26-1
+Removed Pin From Net: NetName=AVDD Pin=C26-2
+Change Component Footprint: Designator=C26 Old Footprint=FP-AC1206-0_85-IPC_C New Footprint=WCAP-CSGP_0603_L1.6W0.8H0.8_Reflow
+Change Component Comment : Designator=C26 Old Comment=100nF New Comment=0.1uF
+Change Managed Component Library Link : Designator=C26 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 Old ItemGUID=D729F4E7-FD4E-4266-B59E-DDFF8A4AAECA New ItemGUID=15C13E94-D364-4E7D-B336-28C19B066C05 Old RevisionGUID=7C46996B-B9AC-4AF1-9E99-A592071B00B3 New RevisionGUID=8885A7E5-0489-4F8A-B2EA-6B84A3FAB31C
+Change component parameters: Designator = "C26" ("C26"); Footprint = "FP-AC1206-0_85-IPC_C"; UniqueID = "\RZSCJKQX" ("\RZSCJKQX")
+Added Pin To Net: NetName=AVDD Pin=C26-1
+Added Pin To Net: NetName=GND Pin=C26-2
+Added Member To Class: ClassName=Main Member=Component C12 EEEFT1H331GP
+Added Member To Class: ClassName=Main Member=Component C15 10pF
+Added Member To Class: ClassName=Main Member=Component C16 8.2nF
+Added Member To Class: ClassName=Main Member=Component C19 1uF
+Added Member To Class: ClassName=Main Member=Component C20 1uF
+Added Member To Class: ClassName=Main Member=Component C22 0.1uF
+Added Member To Class: ClassName=Main Member=Component C23 0.1uF
+Added Member To Class: ClassName=Main Member=Component C25 10uF
+Added Member To Class: ClassName=Main Member=Component C26 0.1uF
+Added Member To Class: ClassName=Main Member=Component R1 1k
+Added Member To Class: ClassName=Main Member=Component R2 5.1kO
+Added Member To Class: ClassName=Main Member=Component R3 470
+Added Member To Class: ClassName=Main Member=Component R4 1k
+Added Member To Class: ClassName=Main Member=Component R5 10k
+Added Member To Class: ClassName=Main Member=Component R7 5.1kO
+Added Member To Class: ClassName=Main Member=Component R8 10k
+Added Member To Class: ClassName=Main Member=Component R10 10k
+Added Member To Class: ClassName=Main Member=Component R12 10.5k
+Added Member To Class: ClassName=Main Member=Component R14 10k
+Added Member To Class: ClassName=Main Member=Component R15 10K
+Added Member To Class: ClassName=Main Member=Component R17 10m

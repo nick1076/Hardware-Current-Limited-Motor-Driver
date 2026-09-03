@@ -1,0 +1,425 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304px" height="304px" viewbox="0 0 304 304" version="1.1">
+  <title>TPS54X31_BUCK_DDA_A_top: null</title>
+  <desc>TPS54X31_BUCK_DDA_A WebTHERM&amp;reg; Board Layout file</desc>
+<defs>
+  <g id="boardtop" transform="scale(0.1016,-0.1016) translate(0,-3000.0)">
+      <rect x="0" y="0" width="3000" height="3000" stroke="#006600" stroke-width="0" fill="#006600" type="Fill" layer="PCB" />
+      <polygon net="2" points="1425,1490 1305,1490 1305,1295 1302,1295 1227,1295 1227,1295 1210,1295 1210,1075 30,1075 30,1540 1425,1540" stroke-width="0.0" stroke="#ff9900" fill="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <polygon net="0" points="2969,30 30,30 30,1055 1445,1055 1445,1640 1330,1640 1330,1560 30,1560 30,2280 1545,2280 1545,1540 2035,1540 2035,1480 1665,1480 1665,1490 1545,1490 1545,1190 2070,1190 2070,2969 2969,2969" stroke-width="0.0" stroke="#ff9900" fill="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <polygon net="8" points="2050,2300 30,2300 30,2969 2050,2969" stroke-width="0.0" stroke="#ff9900" fill="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <polygon net="7" points="2050,1715 1665,1715 1665,1550 1565,1550 1565,2280 2050,2280" stroke-width="0.0" stroke="#ff9900" fill="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <polygon net="7" points="1584,2112 1584,2205 2029,2205 2029,2112" stroke-width="0.0" stroke="#ff9900" fill="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <polygon net="8" points="1584,2374 1584,2467 2029,2467 2029,2374" stroke-width="0.0" stroke="#ff9900" fill="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <polygon net="7" points="1587,1633 1587,1705 1662,1705 1662,1633" stroke-width="0.0" stroke="#ff9900" fill="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <polygon net="1" points="1677,1633 1677,1705 1752,1705 1752,1633" stroke-width="0.0" stroke="#ff9900" fill="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="12" x1="1265" y1="1261" x2="1265" y2="1282" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="4" x1="1732" y1="1345" x2="1732" y2="1401" stroke-width="20" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="4" x1="1732" y1="1345" x2="1748" y2="1345" stroke-width="20" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="5" x1="1983" y1="1325" x2="1983" y2="1344" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="8" x1="1983" y1="1277" x2="1983" y2="1297" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="9" x1="1784" y1="1345" x2="1799" y2="1345" stroke-width="20" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="1" x1="1682" y1="1670" x2="1710" y2="1670" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="12" x1="1406" y1="1135" x2="1427" y2="1135" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="6" x1="1406" y1="1245" x2="1406" y2="1288" stroke-width="20" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="6" x1="1406" y1="1245" x2="1422" y2="1245" stroke-width="20" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="12" x1="1315" y1="1135" x2="1406" y2="1135" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="12" x1="1265" y1="1185" x2="1315" y2="1135" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="12" x1="1265" y1="1185" x2="1265" y2="1261" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="0" x1="1473" y1="1245" x2="1473" y2="1245" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="0" x1="1473" y1="1135" x2="1473" y2="1245" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="6" x1="1384" y1="1311" x2="1406" y2="1288" stroke-width="20" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="1" x1="1710" y1="1670" x2="1780" y2="1670" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="7" x1="1604" y1="1594" x2="1630" y2="1620" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="7" x1="1604" y1="1567" x2="1604" y2="1594" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="2" x1="1265" y1="1328" x2="1265" y2="1438" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="5" x1="1942" y1="1442" x2="1983" y2="1442" stroke-width="20" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="5" x1="1915" y1="1415" x2="1942" y2="1442" stroke-width="20" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="5" x1="1915" y1="1290" x2="1915" y2="1415" stroke-width="20" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="5" x1="1880" y1="1255" x2="1915" y2="1290" stroke-width="20" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="5" x1="1645" y1="1255" x2="1880" y2="1255" stroke-width="20" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="5" x1="1604" y1="1296" x2="1645" y2="1255" stroke-width="20" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="5" x1="1604" y1="1296" x2="1604" y2="1417" stroke-width="20" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="4" x1="1667" y1="1442" x2="1733" y2="1442" stroke-width="20" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="4" x1="1732" y1="1401" x2="1733" y2="1402" stroke-width="20" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="4" x1="1733" y1="1402" x2="1733" y2="1442" stroke-width="20" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="9" x1="1858" y1="1367" x2="1858" y2="1442" stroke-width="20" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="9" x1="1835" y1="1345" x2="1858" y2="1367" stroke-width="20" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="9" x1="1799" y1="1345" x2="1835" y2="1345" stroke-width="20" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="5" x1="1983" y1="1344" x2="1983" y2="1442" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="0" x1="1858" y1="1509" x2="1983" y2="1509" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="0" x1="1780" y1="1509" x2="1780" y2="1509" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="0" x1="1733" y1="1509" x2="1780" y2="1509" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="0" x1="1780" y1="1509" x2="1858" y2="1509" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="0" x1="1660" y1="1509" x2="1733" y2="1509" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="6" x1="1384" y1="1311" x2="1384" y2="1417" stroke-width="20" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="12" x1="1325" y1="1275" x2="1325" y2="1450" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="12" x1="1311" y1="1261" x2="1325" y2="1275" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="12" x1="1265" y1="1261" x2="1311" y2="1261" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="8" x1="1983" y1="1277" x2="2045" y2="1277" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="1" x1="1384" y1="1567" x2="1384" y2="1606" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="4" x1="1604" y1="1467" x2="1643" y2="1467" stroke-width="20" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="4" x1="1643" y1="1467" x2="1667" y2="1442" stroke-width="20" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="12" x1="1342" y1="1467" x2="1384" y2="1467" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="12" x1="1325" y1="1450" x2="1342" y2="1467" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="0" x1="1494" y1="1492" x2="1494" y2="1499" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="0" x1="1494" y1="1499" x2="1512" y2="1517" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="0" x1="1512" y1="1517" x2="1604" y2="1517" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="0" x1="1604" y1="1517" x2="1653" y2="1517" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="0" x1="1653" y1="1517" x2="1660" y2="1509" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="2" x1="1302" y1="1517" x2="1384" y2="1517" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="2" x1="1265" y1="1480" x2="1302" y2="1517" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="2" x1="1265" y1="1438" x2="1265" y2="1480" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="2" x1="1077" y1="1392" x2="1123" y2="1438" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="2" x1="1123" y1="1438" x2="1265" y2="1438" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="2" x1="427" y1="1392" x2="985" y2="1392" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="2" x1="404" y1="1416" x2="427" y2="1392" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="2" x1="183" y1="1416" x2="404" y2="1416" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="2" x1="985" y1="1392" x2="1077" y2="1392" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="0" x1="542" y1="1707" x2="985" y2="1707" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="0" x1="1419" y1="1769" x2="1419" y2="1885" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="0" x1="1357" y1="1707" x2="1419" y2="1769" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="0" x1="985" y1="1707" x2="1357" y2="1707" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="0" x1="1303" y1="2133" x2="1361" y2="2133" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="0" x1="1361" y1="2133" x2="1419" y2="2075" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="0" x1="1419" y1="1885" x2="1419" y2="2075" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="7" x1="1700" y1="1800" x2="1700" y2="1885" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="7" x1="1630" y1="1730" x2="1700" y2="1800" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="7" x1="1630" y1="1670" x2="1630" y2="1730" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="7" x1="1630" y1="1620" x2="1630" y2="1670" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="7" x1="1807" y1="1932" x2="1807" y2="2159" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="7" x1="1760" y1="1885" x2="1807" y2="1932" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="7" x1="1700" y1="1885" x2="1760" y2="1885" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="8" x1="1499" y1="2420" x2="1807" y2="2420" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="8" x1="1471" y1="2448" x2="1499" y2="2420" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="8" x1="1303" y1="2448" x2="1471" y2="2448" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="0" x1="185" y1="2133" x2="1303" y2="2133" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="0" x1="183" y1="2136" x2="185" y2="2133" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="0" x1="183" y1="1701" x2="536" y2="1701" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="0" x1="536" y1="1701" x2="542" y2="1707" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="8" x1="183" y1="2441" x2="921" y2="2441" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="8" x1="928" y1="2448" x2="1303" y2="2448" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="8" x1="921" y1="2441" x2="928" y2="2448" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="5" x1="1982" y1="1325" x2="1982" y2="1362" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="8" x1="1982" y1="1258" x2="1982" y2="1295" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="9" x1="1857" y1="1423" x2="1857" y2="1460" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="0" x1="1857" y1="1490" x2="1857" y2="1527" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="0" x1="1472" y1="1112" x2="1472" y2="1157" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="12" x1="1405" y1="1112" x2="1405" y2="1157" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="12" x1="1242" y1="1260" x2="1287" y2="1260" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="2" x1="1242" y1="1327" x2="1287" y2="1327" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="9" x1="1798" y1="1322" x2="1798" y2="1367" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="4" x1="1731" y1="1322" x2="1731" y2="1367" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="0" x1="942" y1="1706" x2="1026" y2="1706" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="2" x1="942" y1="1391" x2="1026" y2="1391" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="6" x1="1387" y1="1244" x2="1424" y2="1244" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="0" x1="1454" y1="1244" x2="1491" y2="1244" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="7" x1="1700" y1="1817" x2="1700" y2="1953" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <line net="0" x1="1419" y1="1817" x2="1419" y2="1953" stroke-width="10" stroke="#ff9900" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" layer="TOP" />
+      <rect comp="1" net="1" pin="1" x="1611" y="1640" width="44" height="57" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="1" net="7" pin="2" x="1682" y="1640" width="44" height="57" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <circle comp="2" net="0" pin="1" cx="182.5" cy="2135.8" r="32" stroke-width="0" stroke="#ff9900" fill="#ff9900" layer="TOP" opacity="1.0" />
+      <circle comp="3" net="0" pin="1" cx="182.5" cy="1700.7" r="32" stroke-width="0" stroke="#ff9900" fill="#ff9900" layer="TOP" opacity="1.0" />
+      <circle comp="4" net="8" pin="1" cx="182.5" cy="2438.9" r="32" stroke-width="0" stroke="#ff9900" fill="#ff9900" layer="TOP" opacity="1.0" />
+      <circle comp="5" net="2" pin="1" cx="182.5" cy="1413.3" r="32" stroke-width="0" stroke="#ff9900" fill="#ff9900" layer="TOP" opacity="1.0" />
+      <rect comp="6" net="8" pin="1" x="1570.8" y="2341.1" width="315" height="106" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="6" net="7" pin="2" x="1570.8" y="2132.6" width="315" height="106" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="7" net="1" pin="1" x="1354.3" y="1555.3" width="78.7" height="23.6" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="7" net="2" pin="2" x="1354.3" y="1505.3" width="78.7" height="23.6" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="7" net="12" pin="3" x="1354.3" y="1455.3" width="78.7" height="23.6" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="7" net="6" pin="4" x="1354.3" y="1405.3" width="78.7" height="23.6" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="7" net="5" pin="5" x="1551.1" y="1405.3" width="78.7" height="23.6" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="7" net="4" pin="6" x="1551.1" y="1455.3" width="78.7" height="23.6" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="7" net="0" pin="7" x="1551.1" y="1505.3" width="78.7" height="23.6" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="7" net="7" pin="8" x="1551.1" y="1555.3" width="78.7" height="23.6" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="7" net="0" pin="9" x="1450" y="1433.0" width="83.8" height="118.1" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="8" net="5" pin="1" x="1942.8" y="1394.8" width="71" height="44" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="8" net="0" pin="2" x="1942.8" y="1512.8" width="71" height="44" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="9" net="8" pin="1" x="1942.8" y="1231.0" width="71" height="44" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="9" net="5" pin="2" x="1942.8" y="1349.0" width="71" height="44" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="10" net="9" pin="1" x="1820.3" y="1395.3" width="71" height="44" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="10" net="0" pin="2" x="1820.3" y="1513.3" width="71" height="44" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="11" net="12" pin="1" x="1401.4" y="1118" width="26" height="38" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="11" net="0" pin="2" x="1456.4" y="1118" width="26" height="38" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="12" net="2" pin="1" x="1246.7" y="1305.8" width="38" height="26" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="12" net="12" pin="2" x="1246.7" y="1250.8" width="38" height="26" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="14" net="8" pin="1" x="1431.4" y="2327.1" width="71" height="44" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="14" net="0" pin="2" x="1431.4" y="2209.1" width="71" height="44" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="15" net="4" pin="1" x="1692.8" y="1395.3" width="71" height="44" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="15" net="0" pin="2" x="1692.8" y="1513.3" width="71" height="44" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="16" net="4" pin="1" x="1684.7" y="1310.9" width="44" height="71" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="16" net="9" pin="2" x="1802.7" y="1310.9" width="44" height="71" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="17" net="6" pin="1" x="1420.4" y="1238.5" width="14" height="13" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="17" net="0" pin="2" x="1443.4" y="1238.5" width="14" height="13" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="18" net="2" pin="1" x="1091.6" y="1469" width="71" height="44" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="18" net="0" pin="2" x="1091.6" y="1587" width="71" height="44" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="18" net="2" pin="1" x="936.1" y="1469" width="71" height="44" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="18" net="0" pin="2" x="936.1" y="1587" width="71" height="44" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="13" net="7" pin="1" x="1618.6" y="1835.5" width="45" height="73" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <rect comp="13" net="0" pin="2" x="1446.6" y="1835.5" width="45" height="73" stroke-width="0" stroke="#ff9900" fill="#ff9900" opacity="1.0" layer="TOP" />
+      <circle net="1" cx="1384" cy="1606" r="10.2" r1="14" r2="6" stroke-width="7" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="1" cx="1780" cy="1670" r="10.2" r1="14" r2="6" stroke-width="7" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="8" cx="2045" cy="1277" r="10.2" r1="14" r2="6" stroke-width="7" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="1470" cy="1550" r="9" r1="14" r2="5" stroke-width="9" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="1470" cy="1434" r="9" r1="14" r2="5" stroke-width="9" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="1516" cy="1434" r="9" r1="14" r2="5" stroke-width="9" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="1516" cy="1552" r="9" r1="14" r2="5" stroke-width="9" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="1470" cy="1493" r="9" r1="14" r2="5" stroke-width="9" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="1517" cy="1493" r="9" r1="14" r2="5" stroke-width="9" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="1451" cy="1373" r="10.2" r1="14" r2="6" stroke-width="7" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="1493" cy="1373" r="10.2" r1="14" r2="6" stroke-width="7" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="1537" cy="1374" r="10.2" r1="14" r2="6" stroke-width="7" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="1452" cy="1615" r="10.2" r1="14" r2="6" stroke-width="7" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="1493" cy="1615" r="10.2" r1="14" r2="6" stroke-width="7" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="1539" cy="1615" r="10.2" r1="14" r2="6" stroke-width="7" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="1472" cy="1643" r="10.2" r1="14" r2="6" stroke-width="7" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="1515" cy="1643" r="10.2" r1="14" r2="6" stroke-width="7" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="1472" cy="1344" r="10.2" r1="14" r2="6" stroke-width="7" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="1516" cy="1341" r="10.2" r1="14" r2="6" stroke-width="7" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="183" cy="2136" r="58.8" r1="68" r2="49" stroke-width="19" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="183" cy="1701" r="58.8" r1="68" r2="49" stroke-width="19" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="8" cx="183" cy="2441" r="58.8" r1="68" r2="49" stroke-width="19" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="2" cx="183" cy="1416" r="58.8" r1="68" r2="49" stroke-width="19" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+    </g>
+
+  
+  <g id="boardtopoverlay" transform="scale(0.1016,-0.1016) translate(0,-3000.0)">
+      <text x="1810" y="1655" font-family="Arial" font-style="normal" font-weight="normal" font-size="68" transform="translate(0,3310) scale(1,-1)" fill="#ffffff" opacity="1.0" layer="TOPOVERLAY">Cboot</text>
+      <text x="133" y="2239" font-family="Arial" font-style="normal" font-weight="normal" font-size="68" transform="translate(0,4478) scale(1,-1)" fill="#ffffff" opacity="1.0" layer="TOPOVERLAY">GND1</text>
+      <text x="134" y="1809" font-family="Arial" font-style="normal" font-weight="normal" font-size="68" transform="translate(0,3618) scale(1,-1)" fill="#ffffff" opacity="1.0" layer="TOPOVERLAY">GND</text>
+      <text x="127" y="2550" font-family="Arial" font-style="normal" font-weight="normal" font-size="68" transform="translate(0,5100) scale(1,-1)" fill="#ffffff" opacity="1.0" layer="TOPOVERLAY">VOUT</text>
+      <text x="133" y="1530" font-family="Arial" font-style="normal" font-weight="normal" font-size="68" transform="translate(0,3060) scale(1,-1)" fill="#ffffff" opacity="1.0" layer="TOPOVERLAY">VIN</text>
+      <text x="1767" y="2535" font-family="Arial" font-style="normal" font-weight="normal" font-size="68" transform="translate(0,5070) scale(1,-1)" fill="#ffffff" opacity="1.0" layer="TOPOVERLAY">L1</text>
+      <text x="2288" y="1001" font-family="Arial" font-style="normal" font-weight="normal" font-size="68" transform="translate(0,2002) scale(1,-1)" fill="#ffffff" opacity="1.0" layer="TOPOVERLAY">U1</text>
+      <text x="2039" y="1409" font-family="Arial" font-style="normal" font-weight="normal" font-size="68" transform="translate(0,2818) scale(1,-1)" fill="#ffffff" opacity="1.0" layer="TOPOVERLAY">Rfbb</text>
+      <text x="1958" y="1176" font-family="Arial" font-style="normal" font-weight="normal" font-size="68" transform="translate(0,2352) scale(1,-1)" fill="#ffffff" opacity="1.0" layer="TOPOVERLAY">Rfbt</text>
+      <text x="2070" y="1606" font-family="Arial" font-style="normal" font-weight="normal" font-size="68" transform="translate(0,3212) scale(1,-1)" fill="#ffffff" opacity="1.0" layer="TOPOVERLAY">Ccomp</text>
+      <text x="1535" y="1120" font-family="Arial" font-style="normal" font-weight="normal" font-size="68" transform="translate(0,2240) scale(1,-1)" fill="#ffffff" opacity="1.0" layer="TOPOVERLAY">RenB</text>
+      <text x="1062" y="1230" font-family="Arial" font-style="normal" font-weight="normal" font-size="68" transform="translate(0,2460) scale(1,-1)" fill="#ffffff" opacity="1.0" layer="TOPOVERLAY">RenT</text>
+      <text x="1275" y="1870" font-family="Arial" font-style="normal" font-weight="normal" font-size="68" transform="translate(0,3740) scale(1,-1)" fill="#ffffff" opacity="1.0" layer="TOPOVERLAY">D1</text>
+      <text x="1240" y="2555" font-family="Arial" font-style="normal" font-weight="normal" font-size="68" transform="translate(0,5110) scale(1,-1)" fill="#ffffff" opacity="1.0" layer="TOPOVERLAY">Cout</text>
+      <text x="1685" y="1570" font-family="Arial" font-style="normal" font-weight="normal" font-size="68" transform="translate(0,3140) scale(1,-1)" fill="#ffffff" opacity="1.0" layer="TOPOVERLAY">Ccomp2</text>
+      <text x="1700" y="1245" font-family="Arial" font-style="normal" font-weight="normal" font-size="68" transform="translate(0,2490) scale(1,-1)" fill="#ffffff" opacity="1.0" layer="TOPOVERLAY">Rcomp</text>
+      <text x="1535" y="1230" font-family="Arial" font-style="normal" font-weight="normal" font-size="68" transform="translate(0,2460) scale(1,-1)" fill="#ffffff" opacity="1.0" layer="TOPOVERLAY">Css</text>
+      <text x="937" y="1810" font-family="Arial" font-style="normal" font-weight="normal" font-size="68" transform="translate(0,3620) scale(1,-1)" fill="#ffffff" opacity="1.0" layer="TOPOVERLAY">Cin</text>
+      <circle net="1" cx="1384" cy="1606" r="10.2" r1="14" r2="6" stroke-width="7" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="1" cx="1780" cy="1670" r="10.2" r1="14" r2="6" stroke-width="7" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="8" cx="2045" cy="1277" r="10.2" r1="14" r2="6" stroke-width="7" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="1470" cy="1550" r="9" r1="14" r2="5" stroke-width="9" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="1470" cy="1434" r="9" r1="14" r2="5" stroke-width="9" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="1516" cy="1434" r="9" r1="14" r2="5" stroke-width="9" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="1516" cy="1552" r="9" r1="14" r2="5" stroke-width="9" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="1470" cy="1493" r="9" r1="14" r2="5" stroke-width="9" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="1517" cy="1493" r="9" r1="14" r2="5" stroke-width="9" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="1451" cy="1373" r="10.2" r1="14" r2="6" stroke-width="7" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="1493" cy="1373" r="10.2" r1="14" r2="6" stroke-width="7" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="1537" cy="1374" r="10.2" r1="14" r2="6" stroke-width="7" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="1452" cy="1615" r="10.2" r1="14" r2="6" stroke-width="7" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="1493" cy="1615" r="10.2" r1="14" r2="6" stroke-width="7" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="1539" cy="1615" r="10.2" r1="14" r2="6" stroke-width="7" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="1472" cy="1643" r="10.2" r1="14" r2="6" stroke-width="7" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="1515" cy="1643" r="10.2" r1="14" r2="6" stroke-width="7" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="1472" cy="1344" r="10.2" r1="14" r2="6" stroke-width="7" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="1516" cy="1341" r="10.2" r1="14" r2="6" stroke-width="7" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="183" cy="2136" r="58.8" r1="68" r2="49" stroke-width="19" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="0" cx="183" cy="1701" r="58.8" r1="68" r2="49" stroke-width="19" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="8" cx="183" cy="2441" r="58.8" r1="68" r2="49" stroke-width="19" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+      <circle net="2" cx="183" cy="1416" r="58.8" r1="68" r2="49" stroke-width="19" stroke="#ff9900" fill="#ffffff" opacity="1" layer="MULTILAYER" />
+    </g>
+
+  
+<g id="0805">
+  <g id="MASK" style="display:none;">
+  	<g style="display:inline;">
+  		<rect x="0.279" y="0.279" width="7.442" height="4.442"/>
+  		<path d="M7.442,0.558v3.884H0.558V0.558H7.442 M8,0H0v5h8V0L8,0z"/>
+  	</g>
+  </g>
+  <g id="COLOR">
+  	<rect style="fill:#CBCBCB;" width="8" height="5"/>
+  	<rect x="1.75" style="fill:#363636;" width="4.5" height="5"/>
+  </g>
+  <g id="OUTLINE" style="display:none;">
+  	<g style="display:inline;">
+  		<path d="M7.442,0.558v3.884H0.558V0.558H7.442 M8,0H0v5h8V0L8,0z"/>
+  	</g>
+  	<g style="display:inline;">
+  		<path d="M5.656,0.594v3.812H2.344V0.594H5.656 M6.25,0h-4.5v5h4.5V0L6.25,0z"/>
+  	</g>
+  </g>
+</g>
+<g id="SDR0805">
+  <g id="Mask" display="none">
+  	<path display="inline" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" d="M31.5,17.462l-0.09,0.031h-3.314
+  		c-0.692,0-1.255-0.667-1.255-1.491l0,0c0-0.822,0.563-1.49,1.255-1.49H31.5l-0.002,0.003C31.487,5.357,23.801,0.587,15.878,0.501
+  		C7.955,0.416,0.513,5.357,0.502,14.515L0.5,14.512h3.404c0.692,0,1.255,0.668,1.255,1.49l0,0c0,0.824-0.563,1.491-1.255,1.491H0.59
+  		L0.5,17.462c0.013,9.074,7.369,13.808,15.378,14.03C23.887,31.716,31.487,26.799,31.5,17.462z"/>
+  </g>
+  <g id="Color">
+  	<path fill="#808080" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" d="M31.5,17.462l-0.09,0.031h-3.314
+  		c-0.692,0-1.255-0.667-1.255-1.491l0,0c0-0.822,0.563-1.49,1.255-1.49H31.5l-0.002,0.003C31.487,5.357,23.801,0.587,15.878,0.501
+  		C7.955,0.416,0.513,5.357,0.502,14.515L0.5,14.512h3.404c0.692,0,1.255,0.668,1.255,1.49l0,0c0,0.824-0.563,1.491-1.255,1.491H0.59
+  		L0.5,17.462c0.013,9.074,7.369,13.808,15.378,14.03C23.887,31.716,31.487,26.799,31.5,17.462z"/>
+  </g>
+  <g id="Outline" display="none">
+  	<path display="inline" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" d="M31.5,17.462l-0.09,0.031
+  		h-3.314c-0.692,0-1.255-0.667-1.255-1.491l0,0c0-0.822,0.563-1.49,1.255-1.49H31.5l-0.002,0.003
+  		C31.487,5.357,23.801,0.587,15.878,0.501C7.955,0.416,0.513,5.357,0.502,14.515L0.5,14.512h3.404c0.692,0,1.255,0.668,1.255,1.49
+  		l0,0c0,0.824-0.563,1.491-1.255,1.491H0.59L0.5,17.462c0.013,9.074,7.369,13.808,15.378,14.03
+  		C23.887,31.716,31.487,26.799,31.5,17.462z"/>
+  </g>
+</g>
+<g id="DDA0008H">
+  <g id="Mask" display="none">
+  	<rect x="4.5" y="0.5" display="inline" stroke="#000000" width="16" height="20"/>
+  	<g display="inline">
+  		<polygon points="4.5,2.001 0,2.001 0,4.001 4.5,4.001 4.5,2.001 		"/>
+  	</g>
+  	<g display="inline">
+  		<polygon points="4.5,7.042 0,7.042 0,9.042 4.5,9.042 4.5,7.042 		"/>
+  	</g>
+  	<g display="inline">
+  		<polygon points="4.5,12.084 0,12.084 0,14.084 4.5,14.084 4.5,12.084 		"/>
+  	</g>
+  	<g display="inline">
+  		<polygon points="4.5,17.126 0,17.126 0,19.126 4.5,19.126 4.5,17.126 		"/>
+  	</g>
+  	<g display="inline">
+  		<polygon points="25,2.001 20.5,2.001 20.5,4.001 25,4.001 25,2.001 		"/>
+  	</g>
+  	<g display="inline">
+  		<polygon points="25,7.042 20.5,7.042 20.5,9.042 25,9.042 25,7.042 		"/>
+  	</g>
+  	<g display="inline">
+  		<polygon points="25,12.084 20.5,12.084 20.5,14.084 25,14.084 25,12.084 		"/>
+  	</g>
+  	<g display="inline">
+  		<polygon points="25,17.126 20.5,17.126 20.5,19.126 25,19.126 25,17.126 		"/>
+  	</g>
+  </g>
+  <g id="Color">
+  	<rect x="4.5" y="0.5" fill="#999999" stroke="#000000" width="16" height="20"/>
+  	<g>
+  		<polygon points="4.5,2.001 0,2.001 0,4.001 4.5,4.001 4.5,2.001 		"/>
+  	</g>
+  	<g>
+  		<polygon points="4.5,7.042 0,7.042 0,9.042 4.5,9.042 4.5,7.042 		"/>
+  	</g>
+  	<g>
+  		<polygon points="4.5,12.084 0,12.084 0,14.084 4.5,14.084 4.5,12.084 		"/>
+  	</g>
+  	<g>
+  		<polygon points="4.5,17.126 0,17.126 0,19.126 4.5,19.126 4.5,17.126 		"/>
+  	</g>
+  	<g>
+  		<polygon points="25,2.001 20.5,2.001 20.5,4.001 25,4.001 25,2.001 		"/>
+  	</g>
+  	<g>
+  		<polygon points="25,7.042 20.5,7.042 20.5,9.042 25,9.042 25,7.042 		"/>
+  	</g>
+  	<g>
+  		<polygon points="25,12.084 20.5,12.084 20.5,14.084 25,14.084 25,12.084 		"/>
+  	</g>
+  	<g>
+  		<polygon points="25,17.126 20.5,17.126 20.5,19.126 25,19.126 25,17.126 		"/>
+  	</g>
+  </g>
+  <g id="Outline" display="none">
+  	<rect x="4.5" y="0.5" display="inline" fill="none" stroke="#000000" width="16" height="20"/>
+  	<g display="inline">
+  		<polygon points="4.5,2.001 0,2.001 0,4.001 4.5,4.001 4.5,2.001 		"/>
+  	</g>
+  	<g display="inline">
+  		<polygon points="4.5,7.042 0,7.042 0,9.042 4.5,9.042 4.5,7.042 		"/>
+  	</g>
+  	<g display="inline">
+  		<polygon points="4.5,12.084 0,12.084 0,14.084 4.5,14.084 4.5,12.084 		"/>
+  	</g>
+  	<g display="inline">
+  		<polygon points="4.5,17.126 0,17.126 0,19.126 4.5,19.126 4.5,17.126 		"/>
+  	</g>
+  	<g display="inline">
+  		<polygon points="25,2.001 20.5,2.001 20.5,4.001 25,4.001 25,2.001 		"/>
+  	</g>
+  	<g display="inline">
+  		<polygon points="25,7.042 20.5,7.042 20.5,9.042 25,9.042 25,7.042 		"/>
+  	</g>
+  	<g display="inline">
+  		<polygon points="25,12.084 20.5,12.084 20.5,14.084 25,14.084 25,12.084 		"/>
+  	</g>
+  	<g display="inline">
+  		<polygon points="25,17.126 20.5,17.126 20.5,19.126 25,19.126 25,17.126 		"/>
+  	</g>
+  </g>
+</g>
+<g id="1206">
+  <g>
+  	<rect x="0.5" y="0.5" fill="#5B5B5B" stroke="#000000" width="13" height="7"/>
+  	<rect x="0.5" y="0.5" fill="#C6C6C6" stroke="#000000" width="3" height="7"/>
+  	<rect x="10.5" y="0.501" fill="#C6C6C6" stroke="#000000" width="3" height="6.999"/>
+  </g>
+</g>
+<g id="1206_190">
+  <g>
+  	<rect x="0.5" y="0.5" fill="#5B5B5B" stroke="#000000" width="13" height="7"/>
+  	<rect x="0.5" y="0.5" fill="#C6C6C6" stroke="#000000" width="3" height="7"/>
+  	<rect x="10.5" y="0.501" fill="#C6C6C6" stroke="#000000" width="3" height="6.999"/>
+  </g>
+</g>
+<g id="0201">
+  <g id="Mask" display="none">
+  	<rect x="0.5" y="0.5" display="inline" stroke="#000000" width="2.4" height="1.2"/>
+  </g>
+  <g id="Color">
+  	<rect x="0.5" y="0.5" fill="#404040" stroke="#000000" width="2.4" height="1.2"/>
+  </g>
+  <g id="Outline" display="none">
+  	<rect x="0.5" y="0.5" display="inline" fill="none" stroke="#000000" width="2.4" height="1.2"/>
+  </g>
+</g>
+<g id="M-FLAT">
+  <g id="Mask" display="none">
+  	<rect x="2.3" y="0.5" display="inline" stroke="#000000" width="15.2" height="9.6"/>
+  	<rect x="0.5" y="1.8" display="inline" stroke="#000000" width="1.8" height="7"/>
+  	<rect x="17.5" y="1.8" display="inline" stroke="#000000" width="1.8" height="7"/>
+  </g>
+  <g id="Color">
+  	<rect x="2.3" y="0.5" fill="#5B5B5B" stroke="#000000" width="15.2" height="9.6"/>
+  	<rect x="0.5" y="1.8" fill="#C6C6C6" stroke="#000000" width="1.8" height="7"/>
+  	<rect x="17.5" y="1.8" fill="#C6C6C6" stroke="#000000" width="1.8" height="7"/>
+  </g>
+  <g id="Outline" display="none">
+  	<rect x="2.3" y="0.5" display="inline" fill="none" stroke="#000000" width="15.2" height="9.6"/>
+  	<rect x="0.5" y="1.8" display="inline" fill="none" stroke="#000000" width="1.8" height="7"/>
+  	<rect x="17.5" y="1.8" display="inline" fill="none" stroke="#000000" width="1.8" height="7"/>
+  </g>
+</g>
+</defs>
+<g id="board">
+  <use x="0" y="0" width="304.0" height="304.0" xlink:href="#boardtop" />
+  <use x="0" y="0" width="304.0" height="304.0" xlink:href="#boardtopoverlay" />
+  <g id="topview_images">
+    <use x="165.0" y="132.0" width="8.0" height="5.0" name="1_Cboot_0805" xlink:href="#0805" />
+    <rect x="15.0" y="84.0" width="6.0" height="6.0" transform="rotate(-270.0 18.0 87.0)" name="2_GND1_TP-1502" style="fill:white;stroke:black;stroke-width:1;" />
+    <rect x="15.0" y="128.0" width="6.0" height="6.0" transform="rotate(-270.0 18.0 132.0)" name="3_GND_TP-1502" style="fill:white;stroke:black;stroke-width:1;" />
+    <rect x="15.0" y="53.0" width="6.0" height="6.0" transform="rotate(-270.0 18.0 57.0)" name="4_VOUT_TP-1502" style="fill:white;stroke:black;stroke-width:1;" />
+    <rect x="15.0" y="157.0" width="6.0" height="6.0" transform="rotate(-270.0 18.0 161.0)" name="5_VIN_TP-1502" style="fill:white;stroke:black;stroke-width:1;" />
+    <use x="159.0" y="56.0" width="32.0" height="32.0" transform="rotate(-270.0 175.0 72.0)" name="6_L1_SDR0805" xlink:href="#SDR0805" />
+    <use x="139.0" y="142.0" width="25.0" height="21.0" name="7_U1_DDA0008H" xlink:href="#DDA0008H" />
+    <use x="193.0" y="150.0" width="14.0" height="8.0" transform="rotate(-90.0 200.0 154.0)" name="8_Rfbb_1206" xlink:href="#1206" />
+    <use x="193.0" y="167.0" width="14.0" height="8.0" transform="rotate(-90.0 200.0 171.0)" name="9_Rfbt_1206" xlink:href="#1206" />
+    <use x="181.0" y="150.0" width="14.0" height="8.0" transform="rotate(-90.0 188.0 154.0)" name="10_Ccomp_1206" xlink:href="#1206" />
+    <use x="142.0" y="186.0" width="8.0" height="5.0" name="11_RenB_0805" xlink:href="#0805" />
+    <use x="124.0" y="171.0" width="8.0" height="5.0" transform="rotate(-270.0 128.0 173.0)" name="12_RenT_0805" xlink:href="#0805" />
+    <use x="141.0" y="68.0" width="14.0" height="8.0" transform="rotate(-270.0 148.0 72.0)" name="14_Cout_1206_190" xlink:href="#1206_190" />
+    <use x="168.0" y="150.0" width="14.0" height="8.0" transform="rotate(-90.0 175.0 154.0)" name="15_Ccomp2_1206" xlink:href="#1206" />
+    <use x="172.0" y="164.0" width="14.0" height="8.0" name="16_Rcomp_1206" xlink:href="#1206" />
+    <use x="144.0" y="177.0" width="3.0" height="2.0" name="17_Css_0201" xlink:href="#0201" />
+    <use x="107.0" y="143.0" width="14.0" height="8.0" transform="rotate(-90.0 114.0 147.0)" name="18_Cin_1_1206_190" xlink:href="#1206_190" />
+    <use x="91.0" y="143.0" width="14.0" height="8.0" transform="rotate(-90.0 98.0 147.0)" name="18_Cin_2_1206_190" xlink:href="#1206_190" />
+    <use x="148.0" y="109.0" width="19.0" height="10.0" transform="rotate(-180.0 157.0 114.0)" name="13_D1_M-FLAT" xlink:href="#M-FLAT" />
+  </g>
+</g>
+</svg>
