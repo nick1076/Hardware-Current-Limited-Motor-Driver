@@ -1,0 +1,19 @@
+Change Net Name : Old Net Name=NetJ2_1 New Net Name=DACA_OUT
+Change Net Name : Old Net Name=NetJ3_1 New Net Name=DACB_OUT
+Change Net Name : Old Net Name=NetJ6_1 New Net Name=ADC_IN
+Change Net Name : Old Net Name=NetU3_4 New Net Name=STBY_IN
+Change Net Color : Old Net Color=RGB(110, 255, 255) New Net Color=Default
+Added Member To Class: ClassName=Main Member=Component C13 10uF
+Added Member To Class: ClassName=Main Member=Component C14 10uF
+Added Member To Class: ClassName=Main Member=Component C16 1pF
+Added Member To Class: ClassName=Main Member=Component C18 4.7nF
+Added Member To Class: ClassName=Main Member=Component C20 1uF
+Added Member To Class: ClassName=Main Member=Component C21 1uF
+Added Member To Class: ClassName=Main Member=Component C23 0.1uF
+Added Member To Class: ClassName=Main Member=Component C24 0.1uF
+Added Member To Class: ClassName=Main Member=Component C26 10uF
+Added Member To Class: ClassName=Main Member=Component C27 0.1uF
+Added Member To Class: ClassName=Main Member=Component J2 5019
+Added Member To Class: ClassName=Main Member=Component J3 5019
+Added Member To Class: ClassName=Main Member=Component R3 1k
+Added Member To Class: ClassName=Main Member=Component R4 5.1kO

@@ -1,0 +1,6 @@
+Change Net Name : Old Net Name=NetR1_2 New Net Name=FTDITX_SW
+Change Net Name : Old Net Name=NetR3_2 New Net Name=FTDIRX_SW
+Change Net Name : Old Net Name=NetS1_1 New Net Name=RX
+Change Net Name : Old Net Name=NetS1_4 New Net Name=TX
+Change Net Color : Old Net Color=RGB(110, 255, 255) New Net Color=Default
+Change Net Color : Old Net Color=RGB(110, 255, 255) New Net Color=Default

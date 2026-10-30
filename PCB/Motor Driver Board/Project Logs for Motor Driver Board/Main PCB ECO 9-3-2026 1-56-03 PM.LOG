@@ -1,0 +1,6 @@
+Removed Pin From Net: NetName=SENSE- Pin=J3-1
+Added Pin To Net: NetName=SENSE- Pin=J3-2
+Added Pin To Net: NetName=NetJ3_1 Pin=J3-1
+Added Pin To Net: NetName=NetJ3_1 Pin=U11-5
+Added Pin To Net: NetName=NetJ3_1 Pin=U11-6
+Added Net: Name=NetJ3_1
