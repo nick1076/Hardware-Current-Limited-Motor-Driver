@@ -1,0 +1,20 @@
+Removed Pin From Net: NetName=12V0 Pin=D2-1
+Removed Pin From Net: NetName=GND Pin=D2-2
+Change Component Footprint: Designator=D2 Old Footprint=WE-TVSP_DO-214AB_Unidirectional New Footprint=LFUS-DO-214AB-2_V
+Change Component Comment : Designator=D2 Old Comment=824540121 New Comment=SMCJ15A
+Change Managed Component Library Link : Designator=D2 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 Old ItemGUID=C72456F2-2C2F-405A-992C-5FB846F369EB New ItemGUID=48E26B11-207C-40A2-AAD7-7EED660E40F0 Old RevisionGUID=6C2FF455-4B9B-4C8C-88F1-35824B7DE85C New RevisionGUID=65396ADF-F568-4848-8F52-EA5640E60E44
+Change component parameters: Designator = "D2" ("D2"); Footprint = "WE-TVSP_DO-214AB_Unidirectional"; UniqueID = "\BQIWYPSS" ("\BQIWYPSS")
+Change component parameters (AddParameter): Name = "Breakdown Voltage-Max"; Value = "18.5V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Breakdown Voltage-Min"; Value = "16.7V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Clamping Voltage-Max"; Value = "24.4V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Datasheet URL"; Value = "http://www.littelfuse.com/products/tvs-diodes/surface-mount/~/media/electronics/datasheets/tvs_diodes/littelfuse_tvs_diode_smcj_datasheet.pdf.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Datasheet Version"; Value = "11/2015"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Directional"; Value = "Uni-Directional"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "Littelfuse"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer URL"; Value = "http://www.littelfuse.com/"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Technology"; Value = "SurfaceMount"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package Description"; Value = "2-Pin Surface Mount Device, Body 6.855 x 5.905 mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package Reference"; Value = "DO-214AB"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power Dissipation"; Value = "1500W"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=D2-1
+Added Pin To Net: NetName=12V0 Pin=D2-2
